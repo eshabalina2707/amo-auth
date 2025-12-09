@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Ваш код amoCRM:</h2>
+<div id="code" style="font-size:20px;color:green"></div>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  if (params.has('code')) {
+    document.getElementById('code').textContent = params.get('code');
+  } else {
+    document.getElementById('code').textContent = 'Код не передан';
+  }
+</script>
+</body>
+</html>
